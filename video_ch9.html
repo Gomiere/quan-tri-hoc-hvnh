@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Video Bài Giảng Chuyên Sâu Chương 9 – Quản Trị Học HVNH (23 phút)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: "Be Vietnam Pro", system-ui, sans-serif;
+      background: #0f172a; color: #f8fafc; min-height: 100vh;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; }
+    .top {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 16px;
+    }
+    h1 { margin: 0; font-size: 20px; font-weight: 800; color: #ffffff; }
+    .sub { font-size: 13.5px; color: #94a3b8; margin-top: 4px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 14px; border-radius: 8px; font-weight: 700; font-size: 13.5px;
+      text-decoration: none; border: 1px solid #334155; background: #1e293b; color: #f8fafc;
+      cursor: pointer; transition: .15s;
+    }
+    .btn:hover { background: #334155; }
+    .btn-gold { background: #d97706; border-color: #d97706; color: #fff; }
+    .btn-gold:hover { background: #b45309; }
+    .player-box {
+      background: #020617; border-radius: 14px; overflow: hidden;
+      border: 1px solid #1e293b; box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    }
+    video { width: 100%; display: block; aspect-ratio: 16/9; background: #000; }
+    .controls-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; padding: 12px 16px; background: #1e293b; border-top: 1px solid #334155;
+    }
+    .speed-group { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cbd5e1; }
+    .spd {
+      padding: 5px 10px; border-radius: 6px; border: 1px solid #475569;
+      background: #0f172a; color: #e2e8f0; font-weight: 700; font-size: 12.5px; cursor: pointer;
+    }
+    .spd.active { background: #2563eb; border-color: #2563eb; color: #fff; }
+    .chapters {
+      margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px;
+    }
+    .ch-btn {
+      text-align: left; padding: 11px 14px; border-radius: 10px;
+      background: #1e293b; border: 1px solid #334155; color: #f8fafc;
+      cursor: pointer; transition: .15s; display: flex; gap: 12px; align-items: flex-start;
+    }
+    .ch-btn:hover { border-color: #f59e0b; background: #273549; }
+    .ch-time {
+      font-family: ui-monospace, monospace; font-weight: 800; font-size: 13px;
+      padding: 3px 8px; border-radius: 6px; background: #0f172a; color: #fbbf24; flex-shrink: 0;
+    }
+    .ch-title { font-weight: 700; font-size: 13.5px; margin-bottom: 3px; }
+    .ch-desc { font-size: 12.2px; color: #94a3b8; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Video Chuyên Sâu Chương 9: Đạo đức Kinh doanh &amp; CSR (23 phút · HD)</h1>
+        <div class="sub">16 slide giải thích chi tiết mọi khái niệm, 5 quan điểm đạo đức, Kohlberg, 3P, ISO 26000, Tháp Carroll &amp; 8 bẫy trắc nghiệm</div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="./index.html">← Web Trắc nghiệm (498 câu)</a>
+        <a class="btn" href="./video.html">Video 1 tiếng (6 chương)</a>
+        <a class="btn btn-gold" href="./video/Bai_Giang_Chuong_9_20_Phut.mp4" download>⬇ Tải MP4 (15 MB)</a>
+      </div>
+    </div>
+
+    <div class="player-box">
+      <video id="vid" controls preload="metadata" playsinline>
+        <source src="./video/Bai_Giang_Chuong_9_20_Phut.mp4" type="video/mp4" />
+        Trình duyệt của bạn không hỗ trợ phát video HTML5.
+      </video>
+      <div class="controls-bar">
+        <span style="font-size:13px;color:#cbd5e1">Bấm vào từng mục bên dưới để nhảy thẳng tới phần cần ôn</span>
+        <div class="speed-group">
+          <span>Tốc độ phát:</span>
+          <button class="spd active" data-rate="1">1.0x</button>
+          <button class="spd" data-rate="1.25">1.25x</button>
+          <button class="spd" data-rate="1.5">1.5x</button>
+          <button class="spd" data-rate="1.75">1.75x</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="chapters">
+      <button class="ch-btn" data-sec="0"><span class="ch-time">00:00</span><div><div class="ch-title">Mở đầu &amp; Khái niệm Đạo đức</div><div class="ch-desc">Giá trị – Chuẩn mực – Hành vi &amp; Phân biệt Đạo đức vs Pháp luật.</div></div></button>
+      <button class="ch-btn" data-sec="181"><span class="ch-time">03:01</span><div><div class="ch-title">Quan điểm 1–3: Vị lợi, Vị kỷ, Quyền đạo đức</div><div class="ch-desc">Tiêu chí đánh giá, ưu điểm, rủi ro và ví dụ từng quan điểm.</div></div></button>
+      <button class="ch-btn" data-sec="438"><span class="ch-time">07:18</span><div><div class="ch-title">Quan điểm 4–5: Công bằng (3 dạng) &amp; Thực dụng</div><div class="ch-desc">Phân phối, Thủ tục, Đền bù + từ khóa nhận diện &amp; bẫy Đề 01.</div></div></button>
+      <button class="ch-btn" data-sec="625"><span class="ch-time">10:25</span><div><div class="ch-title">Yếu tố tác động &amp; Mục tiêu Cuối cùng vs Trung gian</div><div class="ch-desc">Văn hóa công ty, áp lực tập thể &amp; rủi ro từ mục tiêu trung gian.</div></div></button>
+      <button class="ch-btn" data-sec="709"><span class="ch-time">11:49</span><div><div class="ch-title">3 Cấp độ Phát triển Đạo đức (Kohlberg)</div><div class="ch-desc">Tiền quy ước – Quy ước – Hậu quy ước (6 giai đoạn) &amp; case HIV/AIDS.</div></div></button>
+      <button class="ch-btn" data-sec="802"><span class="ch-time">13:22</span><div><div class="ch-title">CSR, Hệ thống mở, 3P &amp; ISO 26000</div><div class="ch-desc">Phát triển bền vững, Profit–People–Planet &amp; bẫy ISO 26000 không chứng nhận.</div></div></button>
+      <button class="ch-btn" data-sec="969"><span class="ch-time">16:09</span><div><div class="ch-title">Tháp 4 bậc Carroll &amp; Thực trạng VN</div><div class="ch-desc">Kinh tế → Pháp lý → Đạo đức → Từ thiện; 4 hạn chế &amp; 2 quan điểm tại VN.</div></div></button>
+      <button class="ch-btn" data-sec="1141"><span class="ch-time">19:01</span><div><div class="ch-title">Lợi ích – Khó khăn &amp; 7 Cơ chế quản trị</div><div class="ch-desc">7 công cụ quản trị đạo đức (lãnh đạo, quy tắc, ủy ban, đường dây nóng, người thổi còi).</div></div></button>
+      <button class="ch-btn" data-sec="1307"><span class="ch-time">21:47</span><div><div class="ch-title">Tổng kết 8 Bẫy Trắc nghiệm Kinh điển</div><div class="ch-desc">Chốt nhanh 8 điểm dễ sai nhất để ăn trọn Phần 1 Trắc nghiệm.</div></div></button>
+    </div>
+  </div>
+  <script>
+    const vid = document.getElementById("vid");
+    document.querySelectorAll(".ch-btn").forEach(b => {
+      b.onclick = () => { vid.currentTime = Number(b.dataset.sec); vid.play(); };
+    });
+    document.querySelectorAll(".spd").forEach(b => {
+      b.onclick = () => {
+        vid.playbackRate = Number(b.dataset.rate);
+        document.querySelectorAll(".spd").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+      };
+    });
+  </script>
+</body>
+</html>
